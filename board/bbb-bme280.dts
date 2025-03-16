@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: GPL-2.0
+#include "ti/omap/am335x-boneblack.dts"
+
+&i2c2 {
+	bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};
