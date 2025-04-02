@@ -1,0 +1,5 @@
+config BR2_PACKAGE_BME280_SYSFS
+	bool "bme280-sysfs"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Kernel module that shows BME280 readings as files in sysfs.
