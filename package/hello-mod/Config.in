@@ -1,0 +1,5 @@
+config BR2_PACKAGE_HELLO_MOD
+	bool "hello-mod"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Kernel module that only prints a message.
